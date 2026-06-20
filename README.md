@@ -56,15 +56,15 @@ Cada receita na lista exibe um ícone específico de acordo com sua categoria (e
 ```bash
 # 1. Clonar o repositório
 git clone https://github.com/PauloAlbqrq/catalogo-receitas-mobile-2026.git
-cd catalogo_receitas
+cd cd catalogo-receitas-mobile-2026
 
 # 2. Instalar as dependências
 flutter pub get
 
-# 3. Executar no dispositivo móvel (Android/iOS)
+# 3. (opção 1) Executar no dispositivo móvel (Android/iOS)
 flutter run
 
-# 4. Executar no navegador (Chrome)
+# 4. (opção 2) Executar no navegador (Chrome)
 flutter run -d chrome
 ```
 
