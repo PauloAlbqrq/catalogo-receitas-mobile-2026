@@ -55,7 +55,7 @@ Cada receita na lista exibe um ícone específico de acordo com sua categoria (e
 
 ```bash
 # 1. Clonar o repositório
-git clone <editar quando publicar o repo>
+git clone https://github.com/PauloAlbqrq/catalogo-receitas-mobile-2026.git
 cd catalogo_receitas
 
 # 2. Instalar as dependências
